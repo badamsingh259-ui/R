@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://robin.games.in/sitemap.xml
